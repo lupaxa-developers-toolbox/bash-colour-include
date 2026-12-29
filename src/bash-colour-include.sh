@@ -13,7 +13,7 @@ if [[ "${BASH_COLOUR_INCLUDE_LOADED-}" == "1" ]]; then
     return 0
 fi
 
-BASH_COLOUR_INCLUDE_VERSION="0.1.0-rc1"
+BASH_COLOUR_INCLUDE_VERSION="0.1.0"
 
 get_version()
 {
